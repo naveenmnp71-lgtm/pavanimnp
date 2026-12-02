@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-ivory text-ink font-sans antialiased;
+  }
+  h1, h2, h3 { @apply font-serif tracking-tight; }
+  :focus-visible { outline: 2px solid #A8873F; outline-offset: 2px; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-none border px-6 py-3 text-sm font-medium tracking-wide transition-all duration-300 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-dark { @apply btn border-ink bg-ink text-ivory hover:bg-goldDark hover:border-goldDark; }
+  .btn-gold { @apply btn border-gold bg-gold text-ink hover:bg-goldDark hover:border-goldDark hover:text-ivory; }
+  .btn-outline { @apply btn border-ink bg-transparent text-ink hover:bg-ink hover:text-ivory; }
+  .btn-sm { @apply px-4 py-2 text-xs; }
+  .input { @apply w-full border border-ink/20 bg-white px-4 py-3 text-sm outline-none transition focus:border-goldDark; }
+  .label { @apply mb-1 block text-xs font-medium uppercase tracking-widest text-ink/60; }
+  .eyebrow { @apply text-xs font-medium uppercase tracking-[0.3em] text-goldDark; }
+  .card { @apply border border-ink/10 bg-white; }
+  .page-fade { animation: fadeUp 0.5s ease both; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

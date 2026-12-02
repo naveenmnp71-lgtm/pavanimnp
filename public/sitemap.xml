@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-SITE with your real address after deployment. Product pages are added by the admin "Sitemap" button. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-SITE/</loc></url>
+  <url><loc>https://YOUR-SITE/#/products</loc></url>
+  <url><loc>https://YOUR-SITE/#/categories</loc></url>
+  <url><loc>https://YOUR-SITE/#/trending</loc></url>
+  <url><loc>https://YOUR-SITE/#/deals</loc></url>
+  <url><loc>https://YOUR-SITE/#/about</loc></url>
+  <url><loc>https://YOUR-SITE/#/contact</loc></url>
+  <url><loc>https://YOUR-SITE/#/affiliate-disclosure</loc></url>
+</urlset>
