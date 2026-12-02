@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { isConfigured } from '../lib/supabase'
+import { isConfigured, configProblem } from '../lib/supabase'
 
 export function Loading({ label = 'Loading…' }: { label?: string }) {
   return (
@@ -51,7 +51,7 @@ export function SetupNotice() {
   if (isConfigured) return null
   return (
     <div className="bg-ink px-5 py-3 text-center text-xs text-ivory" role="alert">
-      Database not connected yet. Follow the README steps to add your Supabase keys — the site will then show your products.
+      Database not connected: {configProblem}
     </div>
   )
 }
